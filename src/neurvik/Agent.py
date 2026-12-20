@@ -23,6 +23,8 @@ class Agent:
             base_url=os.getenv("BASE_URL")
            )
 
+    
+
 
     def ask(self,user_input):
         response = self.client.chat.completions.create(
