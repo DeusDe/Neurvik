@@ -1,0 +1,25 @@
+#Virtuelles Enviroment
+.venv 
+#Cache
+__pycache__/
+*.pyc
+#Zugangsdaten
+.env
+.env.*
+#Testing
+.pytest_cache/
+.coverage
+htmlcov/
+# Codequalität
+.ruff_cache/
+#Build
+dist/
+build/
+*.egg-info/
+#IDE
+.idea/
+#Betriebssystem 
+.DS_Store
+Thumbs.db
+#Logging
+*.log

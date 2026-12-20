@@ -1,0 +1,17 @@
+[project]
+name = "neurvik"
+version = "0.1.0"
+description = "Eine kleine KI App die ähnlich zu Claude Code funktionieren soll :D"
+readme = "README.md"
+authors = [
+    { name = "DeusDe", email = "git@deusde.de" }
+]
+requires-python = ">=3.12"
+dependencies = []
+
+[project.scripts]
+neurvik = "neurvik:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
