@@ -21,9 +21,7 @@ Die KI darf weder Code generieren oder ändern noch vollständige Implementierun
 
 ## 2. KI-Unterstützung dokumentieren
 
-Für jede zusammenhängende Fragestellung mit KI-Unterstützung lege ich ein eigenes Issue mit dem Label `KI` an. Darin halte ich die Frage, die erhaltene Unterstützung und meine Erkenntnisse fest. Zugehörige Entwicklungsissues und das KI-Issue verlinke ich gegenseitig.
-
-Solange es keinen Issue-Tracker gibt, speichere ich die Issues als Markdown-Dateien im Ordner [issues](issues/). Das Anlegen und Pflegen eines KI-Issues gehört zur jeweiligen Unterstützung und erfordert kein weiteres Issue.
+Ich entscheide selbst, welche KI-Unterstützung ich festhalten möchte. Nur auf meine ausdrückliche Bitte erstellt oder ergänzt die KI ein Issue mit dem Label `KI`. Dafür genügt eine kurze Zusammenfassung ohne einzelne Prompts.
 
 ## 3. Eigenständiges Lernen
 

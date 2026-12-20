@@ -17,6 +17,4 @@ Dieses Projekt dient dem eigenständigen Lernen von Python und KI-Workflows. Bea
 
 ## KI-Issues
 
-Lege für jede zusammenhängende Fragestellung ein eigenes Issue mit dem Label `KI` an. Aktualisiere es bei Folgefragen zum selben Thema. Ohne Issue-Tracker verwende eine Markdown-Datei unter `issues/` nach dem [ersten Beispiel](issues/001-lernregeln.md).
-
-Dokumentiere Frage und Unterstützung. Übernimm persönliche Erkenntnisse nur aus Aussagen des Lernenden. Verlinke zugehörige Entwicklungsissues gegenseitig. Für die Issue-Pflege selbst ist kein weiteres Issue nötig.
+Lege KI-Issues nur auf ausdrücklichen Wunsch an und aktualisiere sie auch bei Folgefragen nur auf Wunsch. Fasse die Unterstützung dann kurz zusammen, ohne einzelne Prompts zu protokollieren. Übernimm persönliche Erkenntnisse nur aus Aussagen des Lernenden.
